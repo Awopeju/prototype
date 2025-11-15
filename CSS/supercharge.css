@@ -1,0 +1,124 @@
+.supercharge-section{
+
+/* background:radial-gradient(farthest-corner,rgb(255, 255, 255)10%,rgb(165, 165, 165)); */
+}
+
+
+.supercharge-title-div{
+  text-align: center;
+  padding: 20px;
+
+  
+}
+.supercharge-title-div h2{
+  font-size: 3rem;
+  font-weight: 900;
+  
+
+}
+.supercharge-title-div p{
+  font-weight: 700;
+color: grey;
+}
+.supercharge-main-div{
+  margin: 20px;
+}
+.supercharge-subdiv{
+  padding: 20px 0;
+}
+.supercharge-icon{
+  width: 60px;
+  height: 50px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  
+}
+
+.items{
+  background:  black;
+      transition: box-shadow 0.3s ease-in-out;
+      padding: 10px;
+     
+ 
+}
+.items:hover{
+box-shadow: 10px 0 20px rgba(0, 0, 0, 0.366), -10px 0 20px rgba(0, 0, 0,  0.366);
+}
+
+.items p{
+ color: rgba(255, 255, 255, 0.688);
+}
+.supercharge-subitems{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.supercharge-subitems span:nth-child(1){
+  color: rgb(255, 255, 255,0.746);
+  font-size: 2.5rem;
+
+}
+.supercharge-subitems span:last-child{
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.746);
+  margin-top:-20px;
+}
+.items .supercharge-header{
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: rgb(255, 255, 255);
+  padding-top: 10px;
+  margin-bottom: 0;
+
+}
+
+
+
+@media  (max-width:64rem){
+.supercharge-subdiv{
+  padding: 10px;
+  margin: 0;
+}
+}
+
+
+@media  (max-width:32rem){
+
+  .supercharge-title-div h2{
+  font-size: 2.1rem;
+  font-weight: 900;
+}
+.items .supercharge-header{
+  font-size: 1.3rem;
+}
+.supercharge-title-div p{
+  font-weight: 700;
+  color: grey;
+  font-size: 0.9rem;
+}
+.supercharge-subdiv{
+  padding: 10px;
+}
+.supercharge-subitems span:nth-child(1){
+  font-size: 1.2rem;
+
+}.supercharge-subitems span:last-child{
+  font-size: 0.8rem;
+}
+.items p{
+  font-size: 0.9rem;
+}
+.supercharge-icon{
+  width: 50px;
+  height: 50px;
+  border: solid 2px rgb(255, 255, 255);
+}
+.supercharge-icon img{
+  width: 29px;
+}
+}

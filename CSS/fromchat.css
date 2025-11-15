@@ -1,0 +1,24 @@
+.fromchat-section{
+  margin: 40px;
+}
+.fromchat-div button{
+ padding: 8px 30px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: #000;
+  color: white;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+}
+.fromchat-div h2{
+  font-size: 2rem;
+  font-weight: 900;
+  
+  color: black;
+}
+.fromchat-div p{
+  
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.609);
+}
